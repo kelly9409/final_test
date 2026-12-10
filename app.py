@@ -1,6 +1,7 @@
 import streamlit as st
 from omok_utils import *
 
+
 st.set_page_config(page_title='오목', layout='wide')   # 15칸이 들어가게 넓은 화면
 
 # [모바일] 휴대폰(폭 640px 이하)에서도 15칸을 한 줄에 : 열이 세로로 쌓이지 않게
